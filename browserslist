@@ -1,0 +1,8 @@
+## Browserslist: minimal modern browsers
+## Targets recent browser versions for smaller bundles and ES2022 features
+chrome >= 115
+edge >= 115
+firefox >= 115
+safari >= 16
+ios_saf >= 16
+not dead
